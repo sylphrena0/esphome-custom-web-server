@@ -1,5 +1,5 @@
 #include "custom_web_server.h"
-#if defined(USE_NETWORK) && !defined(USE_ZEPHYR)
+#if defined(USE_NETWORK) && !defined(USE_ZEPHYR) && !defined(USE_HOST)
 
 #include "esphome/core/log.h"
 
@@ -41,11 +41,7 @@ void CustomWebServer::handleRequest(AsyncWebServerRequest *request) {
     this->send_not_modified_(request);
     return;
   }
-#ifdef USE_ESP8266
-  auto *response = request->beginResponse_P(200, "text/html", this->data_, this->size_);
-#else
   auto *response = request->beginResponse(200, "text/html", this->data_, this->size_);
-#endif
   response->addHeader("Content-Encoding", "gzip");
   response->addHeader("ETag", this->etag_);
   response->addHeader("Cache-Control", "no-cache");
