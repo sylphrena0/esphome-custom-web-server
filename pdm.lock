@@ -4,8 +4,8 @@
 [metadata]
 groups = ["default", "dev"]
 strategy = ["inherit_metadata"]
-lock_version = "4.5.1"
-content_hash = "sha256:ff4b8e938fbd08d364d1d3058f8fa29fc0232fec0db11ecdf504d21afb3d82da"
+lock_version = "4.6.0"
+content_hash = "sha256:ed24c93fe35e51fc969e46e402b651cee5bf7bec4e1a113d7e6a5c5b3b1a23fc"
 
 [[metadata.targets]]
 requires_python = ">=3.12,<3.15"
@@ -731,7 +731,7 @@ files = [
 
 [[package]]
 name = "esphome"
-version = "2026.11.2"
+version = "2026.11.3"
 requires_python = "<3.16,>=3.12.0"
 summary = "ESPHome is a system to configure your microcontrollers by simple yet powerful configuration files and control them remotely through Home Automation systems."
 groups = ["dev"]
@@ -773,8 +773,8 @@ dependencies = [
     "zeroconf==0.153.0",
 ]
 files = [
-    {file = "esphome-2026.11.2-py3-none-any.whl", hash = "sha256:0514b5c5a275b88a230c4a216271cd7b4ad2d2150a3f9c2574bb01c1903b10ed"},
-    {file = "esphome-2026.11.2.tar.gz", hash = "sha256:d768407c9a6f7fecbf34953f742e51ee1a381701b54f5e784c6f9c7adb880082"},
+    {file = "esphome-2026.11.3-py3-none-any.whl", hash = "sha256:65eb3cb4d7a0f0908f4c080b89d5c15b2c7a7ef45e246ac3008028fb4a398a7d"},
+    {file = "esphome-2026.11.3.tar.gz", hash = "sha256:22b05fa8bd3d566920bb676297b8f585ba373efa82b35eafb9dec57774171f20"},
 ]
 
 [[package]]
