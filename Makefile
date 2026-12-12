@@ -1,7 +1,7 @@
 CONFIGS := tests/esp32-idf.yaml tests/esp8266.yaml
 ESPHOME := pdm run esphome
 
-.PHONY: install config build lint format clean
+.PHONY: install config build lint format clean compare
 
 install:
 	pdm install
@@ -22,3 +22,6 @@ format:
 
 clean:
 	rm -rf tests/.esphome
+
+compare:
+	pdm run scripts/compare.py
