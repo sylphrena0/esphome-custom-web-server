@@ -5,6 +5,8 @@
 
 namespace esphome::custom_web_server {
 
+ESPHOME_LOG_TAG(TAG, "custom_web_server");
+
 void CustomWebServer::setup() {
   this->base_->init();
   if (this->auth_) {
@@ -15,7 +17,7 @@ void CustomWebServer::setup() {
 }
 
 void CustomWebServer::dump_config() {
-  ESP_LOGCONFIG("custom_web_server",
+  ESP_LOGCONFIG(TAG,
                 "Custom Web Server:\n"
                 "  Path: %s\n"
                 "  Size: %u bytes (gzipped)\n"
