@@ -7,8 +7,13 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-    "esphome==2026.12.2",
+    "esphome==2026.12.3",
     "ruff",
+]
+
+[tool.pdm.lock]
+targets = [
+    { platform = "linux" },
 ]
 
 [tool.pdm]
